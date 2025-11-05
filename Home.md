@@ -372,7 +372,7 @@ A projekt nyílt forráskódú. Közreműködésedet szívesen fogadjuk!
 
 ## 👤 Szerző
 
-Lekszikov
+Lekszikov Miklós (LexyGuru)
 
 ## 🙏 Köszönetnyilvánítás
 
